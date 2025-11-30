@@ -161,7 +161,6 @@ Conecte LEDs nos GPIOs:
 - **`METRICAS_TELEPLOT.md`**: Guia de métricas e validação
 - **`GUIA_TELEPLOT.md`**: Como usar o Teleplot
 - **`TEORIA.md`**: Fundamentação teórica de RM
-- **`analyze_logs.py`**: Script para análise de logs (opcional)
 
 ---
 
