@@ -158,8 +158,7 @@ Conecte LEDs nos GPIOs:
 ## 📁 Arquivos do Projeto
 
 - **`src/main.cpp`**: Código principal
-- **`METRICAS_TELEPLOT.md`**: Guia de métricas e validação
-- **`GUIA_TELEPLOT.md`**: Como usar o Teleplot
+- **`METRICAS.md`**: Guia de métricas e validação
 - **`TEORIA.md`**: Fundamentação teórica de RM
 
 ---
